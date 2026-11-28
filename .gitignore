@@ -6,3 +6,5 @@ venv/
 *.fit
 *.log
 .DS_Store
+*.der
+bin/
